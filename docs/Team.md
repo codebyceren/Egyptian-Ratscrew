@@ -29,6 +29,7 @@ Ceren later updated the [README](../README.md) and the team contribution record.
 | Check | Reviewer | Observation | Evidence |
 | --- | --- | --- | --- |
 | Player setup | Ceren Günhan | Ceren identified a bot selector in Friends mode. The revised setup accepts human players only in Friends mode and shows difficulty controls in Bots mode. | [Friends](Friends.png), [Bots](Bots.png), [tests 49–54](results.txt) |
+| Player setup and GUI | Muslima Mamajonova | Muslima tested the player setup interface submitted by Ceren, checking the Friends and Bots modes. | [Setup code](../src/view/App.java), [Friends](Friends.png), [Bots](Bots.png) |
 | Desktop workflows | Ceren Günhan | Local play, bot claims, saving and loading after a restart, and pausing, resuming and resizing worked on macOS. | Technical report, page 13 |
 
 ## Automated test results
