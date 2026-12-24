@@ -1,0 +1,38 @@
+digraph EgyptianRatscrew {
+ graph [rankdir=TB, bgcolor="white",nodesep=.24,ranksep=.47,pad=.1]
+ node [shape=record,style=filled,fillcolor="#fff7ed",color="#372329",fontname="DejaVu Sans",fontsize=12]
+ edge [fontname="DejaVu Sans",fontsize=10,color="#372329"]
+ App [label="{App | - m : Match | - draw()\l- perform(char)\l}"]
+ Command [label="{App.Command | + actionPerformed(event)}"]
+ Listener [label="{«interface» | ActionListener}",fillcolor="#f3ded5"]
+ Command -> Listener [style=dashed,arrowhead=empty]
+ App -> Command [dir=both,arrowtail=diamond,arrowhead=none]
+ Art [label="{Art | - match : Match | # paintComponent(g)\l- reach(canvas, seat, x, y, width)\l}"]
+ Archive [label="{Archive | + parse(text)\l+ write(path, text)\l}"]
+ Keys [label="{App.Keys | + dispatchKeyEvent(event)}"]
+ Dispatcher [label="{«interface» | KeyEventDispatcher}",fillcolor="#f3ded5"]
+ Keys -> Dispatcher [style=dashed,arrowhead=empty]
+ App -> Keys [dir=both,arrowtail=diamond,arrowhead=none]
+ Main -> App
+ App -> TurnController [label=" schedules"]
+ TurnController -> Match [style=dashed]
+ App -> Art [label=" creates"]
+ App -> Match [label=" 0..1"]
+ App -> Archive [style=dashed]
+ Art -> Match
+ Archive -> Match [style=dashed,label=" replays"]
+ Match [label="{Match | - remaining : int\l- creditor : int\l| + flip(int)\l+ slap(int)\l+ settle()\l}",fillcolor="#edb9ae"]
+ Player [label="{«abstract» Player | - deck : Deque\l- name : String\l| + responseTime() : int\l+ type() : int\l}"]
+ Card [label="{«record» Card | - id : int | + rank() : int\l+ owed() : int\l}"]
+ Match -> Player [dir=both,arrowtail=diamond,arrowhead=none,label=" 2..4"]
+ Match -> Card [label=" pile 0..52"]
+ Player -> Card [label=" 0..52"]
+ Human -> Player [arrowhead=empty]
+ Computer -> Player [arrowhead=empty]
+ SlapPattern [label="{«interface» SlapPattern | + accepts(List) : boolean}",fillcolor="#f3ded5"]
+ Match -> SlapPattern [dir=both,arrowtail=diamond,arrowhead=none,label=" 2"]
+ DoublePattern -> SlapPattern [arrowhead=empty,style=dashed]
+ SandwichPattern -> SlapPattern [arrowhead=empty,style=dashed]
+ {rank=same; Player;SlapPattern}
+ {rank=same; Human;Computer;Card;DoublePattern;SandwichPattern}
+}

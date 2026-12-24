@@ -1,0 +1,55 @@
+1 | 52 distinct cards | PASS
+2 | Deal 2 seats | PASS
+3 | Deal 3 seats | PASS
+4 | Deal 4 seats | PASS
+5 | Reject empty name | PASS
+6 | Reject duplicate seats | PASS
+7 | Reject one player | PASS
+8 | Reject all bots | PASS
+9 | Reject wrong turn and empty slap | PASS
+10 | Six ordinary flips | PASS
+11 | Double to seat 2 | PASS
+12 | Repeat rejected | PASS
+13 | Sandwich | PASS
+14 | Penalty buried | PASS
+15 | Guided miss protected | PASS
+16 | Payment 1 | PASS
+17 | Payment 2 | PASS
+18 | Payment 3 | PASS
+19 | Payment 4 | PASS
+20 | King then Queen transfers | PASS
+21 | Jack expires automatically | PASS
+22 | Final match overrides | PASS
+23 | Unclaimed award | PASS
+24 | Skip double | PASS
+25 | Human has no timer | PASS
+26 | Bot level 1 | PASS
+27 | Bot level 2 | PASS
+28 | Bot level 3 | PASS
+29 | Missing save | PASS
+30 | UTF8 replay | PASS
+31 | Invalid writes preserve file | PASS
+32 | Pending reload | PASS
+33 | 90 complete games, all cards conserved | PASS
+34 | End rejects flip | PASS
+35 | Extension 3 plus 7 | PASS
+36 | Setup and tutorial | PASS
+37 | Interactive practice | PASS
+38 | Scoreboard rendered | PASS
+39 | Pause cancels bot | PASS
+40 | Resume bot claims | PASS
+41 | Cancel departure keeps paused game | PASS
+42 | Local seats start blank | PASS
+43 | Whitespace blocked | PASS
+44 | Case-insensitive duplicate blocked | PASS
+45 | Guide back keeps typed names | PASS
+46 | Four local seats, third turn | PASS
+47 | All five languages survive save and load | PASS
+48 | Five columns for every localized message | PASS
+49 | Local setup with 2 seats | PASS
+50 | Bot setup with 2 seats | PASS
+51 | Local setup with 3 seats | PASS
+52 | Bot setup with 3 seats | PASS
+53 | Local setup with 4 seats | PASS
+54 | Bot setup with 4 seats | PASS
+TOTAL 54
