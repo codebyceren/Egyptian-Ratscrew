@@ -1,0 +1,8 @@
+Ranks | Original | With SumTen | Result
+empty | false | false | PASS
+3 | false | false | PASS
+3,7 | false | true | PASS
+2,2 | true | true | PASS
+7,3,7 | true | true | PASS
+7,4,7 | true | true | PASS
+3,6 | false | false | PASS

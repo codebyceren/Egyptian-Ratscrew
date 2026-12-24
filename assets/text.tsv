@@ -1,0 +1,84 @@
+solo|Bilgisayara karşı|Play against bots|Contra la máquina|Gegen den Computer|Против компьютера
+friends|Arkadaşlarla|Play with friends|Con amigos|Mit Freunden|С друзьями
+soloDesc|Tek oyuncu • 3 zorluk seviyesi|Solo • 3 difficulty levels|Individual • 3 niveles|Allein • 3 Stufen|Один игрок • 3 уровня сложности
+localDesc|2–4 oyuncu • Aynı klavyede|2–4 players • One keyboard|2–4 personas • Un teclado|2–4 Personen • Eine Tastatur|2–4 игрока • Одна клавиатура
+title|Egyptian Ratscrew|Egyptian Ratscrew|Egyptian Ratscrew|Egyptian Ratscrew|Egyptian Ratscrew
+tag|Kartları takip et. Eşleşmeyi ilk sen yakala.|Follow the cards. Be first to spot a match.|Mira las cartas. Encuentra la pareja primero.|Verfolge die Karten. Erkenne das Paar zuerst.|Следи за картами и первым замечай совпадения.
+help|Nasıl oynanır?|How to play|Cómo jugar|Spielregeln|Как играть
+demo|Alıştırma|Practice|Práctica|Übung|Тренировка
+menu|Ana menü|Home|Inicio|Startseite|Главное меню
+settings|Ayarlar|Settings|Ajustes|Einstellungen|Настройки
+quit|Çıkış|Exit|Salir|Beenden|Выйти
+lang|Dil|Language|Idioma|Sprache|Язык
+guide|Öğrenme modu|Learning mode|Modo de aprendizaje|Lernmodus|Режим обучения
+guided|İpuçları açık. Yanlış vuruşta kart kaybetmezsin.|Hints on. Misses cost no cards.|Con pistas. Fallar no cuesta cartas.|Mit Tipps. Fehler kosten keine Karten.|Подсказки включены. За ошибку карта не снимается.
+normal|Eşleşme olmadan vurursan bir kart kaybedersin.|A wrong slap costs one card.|Un fallo cuesta una carta.|Ein Fehlversuch kostet eine Karte.|За ошибочный удар ты теряешь одну карту.
+players|2–4 oyuncu ve en az bir insan seç.|Select 2–4 players including a human.|Elige 2–4 personas e incluye un humano.|2–4 Spieler, mindestens ein Mensch.|Выбери от 2 до 4 игроков. Хотя бы один должен быть человеком.
+count|Oyuncu sayısı|Players|Jugadores|Spielerzahl|Число игроков
+person|Oyuncu|Player|Jugador|Spieler|Игрок
+name|Birbirinden farklı, 1–14 karakterlik isimler gir.|Enter different names, 1–14 characters each.|Nombres diferentes de 1 a 14 caracteres.|Verschiedene Namen mit 1–14 Zeichen.|Введи разные имена длиной от 1 до 14 символов.
+human|İnsan|Human|Humano|Mensch|Человек
+easy|Bot • Kolay|Bot • Easy|Bot • Fácil|Bot • Leicht|Бот • Легко
+medium|Bot • Orta|Bot • Medium|Bot • Medio|Bot • Mittel|Бот • Средне
+hard|Bot • Zor|Bot • Hard|Bot • Difícil|Bot • Schwer|Бот • Сложно
+back|Geri|Back|Volver|Zurück|Назад
+next|Devam|Next|Siguiente|Weiter|Далее
+skip|Atla|Skip|Saltar|Überspringen|Пропустить
+start|Oyuna başla|Start game|Empezar|Spiel starten|Начать игру
+restart|Yeniden oyna|Play again|Volver a jugar|Neu spielen|Сыграть ещё
+pause|Duraklat|Pause|Pausa|Pause|Пауза
+resume|Oyuna dön|Resume|Continuar|Weiter|Продолжить
+save|Kaydet|Save|Guardar|Speichern|Сохранить
+load|Kayıtlı oyun|Load game|Cargar partida|Spiel laden|Загрузить игру
+saved|Oyun kaydedildi.|Game saved.|Partida guardada.|Spiel gespeichert.|Игра сохранена.
+bad|Kayıt bulunamadı veya geçersiz. Oyun değişmedi.|Save missing or invalid. Game unchanged.|Archivo ausente o inválido. Sin cambios.|Datei fehlt oder ungültig. Spiel unverändert.|Сохранение не найдено или повреждено. Игра не изменилась.
+fail|Kayıt başarısız. Dosya izinlerini kontrol et.|Could not save. Check storage access.|Error al guardar. Revisa el acceso.|Speichern fehlgeschlagen. Zugriff prüfen.|Не удалось сохранить игру. Проверь права доступа к папке.
+overwrite|Önceki kaydın üzerine yazılsın mı?|Replace your previous save?|¿Reemplazar la partida guardada?|Spielstand ersetzen?|Заменить предыдущее сохранение?
+dirty|Ayrılmadan önce oyun kaydedilsin mi?|Save before leaving?|¿Guardar antes de salir?|Vor dem Verlassen speichern?|Сохранить игру перед выходом?
+discard|Kaydetmeden çık|Discard|Descartar|Verwerfen|Выйти без сохранения
+cancel|İptal|Cancel|Cancelar|Abbrechen|Отмена
+confirm|Yeniden başlatılsın mı?|Restart the game?|¿Reiniciar?|Neu starten?|Начать заново?
+log|Oyun geçmişi|Match history|Historial|Spielverlauf|История ходов
+flip|Kart aç|Flip card|Girar carta|Aufdecken|Открыть
+slap|Vur|Slap|Golpear|Schlagen|Ударить
+turn|Sıra|Turn|Turno|Am Zug|Ход
+top|En üstte|Newest|Última|Oben|Сверху
+pile|Ortada|Pile|Pila|Stapel|На столе
+cards|kart|cards|cartas|Karten|Карты
+ready|Başlamak için ilk kartı aç.|Flip the first card to begin.|Gira la primera carta.|Decke die erste Karte auf.|Открой первую карту.
+wait|Bilgisayar kart açacak.|The computer will flip.|El bot girará una carta.|Der Bot deckt gleich auf.|Бот открывает карту.
+go|Sıradaki kapalı kartı aç.|Flip the next face-down card.|Gira la siguiente carta.|Decke die nächste Karte auf.|Открой следующую карту.
+double|Çift|Double|Doble|Paar|Пара
+sandwich|Sandviç|Sandwich|Sándwich|Sandwich|Сэндвич
+match2|Son iki kart aynı. Şimdi vurabilirsin!|Last two match. Slap now!|Las dos últimas coinciden. ¡Golpea!|Zwei gleiche Karten. Jetzt schlagen!|Две одинаковые карты подряд!
+match3|İlk ve son kart aynı. Şimdi vurabilirsin!|Outer cards match. Slap now!|Coinciden los extremos. ¡Golpea!|Gleiche Außenkarten. Jetzt schlagen!|Первая и третья карты совпали!
+left|Kalan kart|Flips left|Intentos|Verbleibend|Осталось попыток
+window|Son kart|Last flip|Última carta|Letzte Karte|Время для удара
+played|açtı|flipped|giró|aufgedeckt|Открытая карта
+out|Destesi boş|Empty hand|Sin cartas|Hand leer|Колода пуста
+face|Özel kart|Special card|Carta especial|Sonderkarte|Особая карта
+switch|Sıra değişti|New challenge|Cambio de turno|Neue Aufgabe|Переход хода
+miss|Yanlış vuruş|Misses|Fallos|Fehlversuche|Ошибки
+hit|Doğru vuruş|Hits|Aciertos|Treffer|Удачные удары
+auto|Otomatik|Automatic|Automáticas|Automatisch|Автосбор
+empty|Önce bir kart açılmalı.|Flip a card first.|Primero gira una carta.|Erst eine Karte aufdecken.|Сначала открой карту.
+blocked|Eşleşme yok. Kart almadın. Ceza yok.|No match. No cards gained or lost.|Sin pareja. Sin premio ni penalización.|Kein Treffer. Keine Karte gewonnen oder verloren.|Нет совпадения. Штрафа нет.
+lost|Yanlış vuruş. Bir kart kapalı olarak ortaya gitti.|Miss. One card went under the pile.|Fallo. Una carta al fondo de la pila.|Fehler. Eine Karte unter den Stapel.|Ошибка! Одна карта ушла под стопку.
+win|Kazanan|Winner|Ganador|Gewinner|Победитель
+stats|Oyun sonucu|Final score|Resultado|Ergebnis|Итоги игры
+note|Otomatik kazanımlar doğru vuruşlara eklenmez.|Automatic collections do not count as hits.|Las automáticas no cuentan como aciertos.|Automatische Gewinne zählen nicht als Treffer.|Автосбор не учитывается в числе удачных ударов.
+how1|Amaç 52 kartı toplamak. Kartların kapalı. Sıra sendeyken SPACE ile bir kart aç. En son açılan kart sağda.|Win all 52 cards. Your deck stays hidden. Press SPACE on your turn. The newest card is on the right.|Reúne las 52 cartas. Pulsa SPACE en tu turno. La última queda a la derecha.|Sammle alle 52 Karten. Decke mit SPACE auf. Die neueste Karte liegt rechts.|Собери все 52 карты. В свой ход нажми пробел. Последняя карта справа.
+how2|7–7 veya 7–3–7 gibi bir eşleşmede, sıra kimde olursa olsun ilk vuran ortayı alır. Semboller önemsiz. Vurmadan da devam edebilirsin.|On 7–7 or 7–3–7 the first slap wins, on anyone’s turn. Ignore suits. You can keep playing without slapping.|Con 7–7 o 7–3–7 gana quien golpee primero, incluso fuera de turno. No importa el palo. Puedes seguir sin golpear.|Bei 7–7 oder 7–3–7 gewinnt der erste Schlag, auch außer der Reihe. Farben sind egal. Du darfst weiterspielen.|Если выпали 7–7 или 7–3–7, первым ударь по стопке. Масть не важна.
+how3|J, Q, K ve A sıradaki oyuncuya 1, 2, 3 ve 4 kart açtırır. Yeni özel kart gelirse sıra hemen değişir. Gelmezse son özel kartı açan ortayı otomatik alır. Eşleşme varsa önce vuruş beklenir.|J, Q, K and A give 1, 2, 3 and 4 flips. A new special passes the challenge immediately. Otherwise the last special wins automatically. A matching slap takes priority.|J, Q, K y A dan 1, 2, 3 y 4 intentos. Otra especial pasa el turno de inmediato. Si no sale, gana la última especial. Un golpe válido tiene prioridad.|J, Q, K und A geben 1, 2, 3 und 4 Versuche. Eine neue Sonderkarte wechselt sofort den Zug. Sonst gewinnt die letzte Sonderkarte. Ein gültiger Schlag geht vor.|Валет, дама, король и туз дают следующему игроку 1, 2, 3 и 4 попытки соответственно.
+how4|Vuruş tuşları oyuncu sırasıyla A, L, V, N. Normal modda yanlış vurursan ortaya bir kapalı kart bırakırsın. Alıştırmada iki kez kart aç ve 7–3–7 oluşunca A ile vur.|Use A, L, V, N in seat order. A miss costs a face-down card in normal mode. In practice flip twice and press A on 7–3–7.|Usa A, L, V, N en orden. Un fallo cuesta una carta en modo normal. En la práctica gira dos veces y pulsa A con 7–3–7.|Nutze A, L, V, N. Im normalen Modus kostet ein Fehler eine Karte. Decke in der Übung zweimal auf und drücke A bei 7–3–7.|Клавиши удара по порядку — A, L, V, N. Ошибка стоит одной карты.
+done|Üç kartı da aldın!|You took all three!|¡Ganaste las tres!|Alle drei gewonnen!|Все три карты у тебя!
+took|{p} {n} kart aldı|{p} took {n} cards|{p} ganó {n} cartas|{p} erhält {n} Karten|{p} забирает стопку (+{n})
+expired|{c} sonrası haklar bitti|No reply to {c}|Sin respuesta a {c}|Keine Antwort auf {c}|После {c} попытки закончились
+lastDeck|Tek deste kaldı|One deck left|Queda un mazo|Ein Stapel übrig|Осталась одна колода
+yourName|Adın|Your name|Tu nombre|Dein Name|Твоё имя
+low|Kolay|Easy|Fácil|Leicht|Легко
+mid|Orta|Medium|Medio|Mittel|Средне
+high|Zor|Hard|Difícil|Schwer|Сложно
+practiceTip|İki kez kart aç. 7–3–7 oluşunca A ile vur.|Flip twice. Press A when you see 7–3–7.|Voltea dos cartas. Pulsa A al ver 7–3–7.|Decke zweimal auf. Drücke A bei 7–3–7.|Открой две карты. Нажми A, когда увидишь 7–3–7.
+optional|İsim (isteğe bağlı)|Name (optional)|Nombre opcional|Name (optional)|Имя по желанию
+newRound|Yeniden başlat|Restart game|Reiniciar partida|Neu starten|Начать заново
