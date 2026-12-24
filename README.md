@@ -1,5 +1,14 @@
 # Egyptian Ratscrew · CS2001 · Project 60
 
+**[GitHub repository and commit history](https://github.com/codebyceren/Egyptian-Ratscrew)**
+
+| Team member | Student ID | Assigned topic |
+| --- | --- | --- |
+| Ceren Günhan | 240201028 | 60 |
+| Muslima Mamajonova | 240201346 | 23 |
+
+Selected project 60 — Egyptian Ratscrew
+
 Java Swing desktop game for 2–4 players. The optional [browser preview](https://egyptian-ratscrew-masa.creamymarmot6.chatgpt.site) is an earlier, separate implementation. It does not run the Java classes or share their saves. The desktop application works offline.
 
 ## Start on macOS
